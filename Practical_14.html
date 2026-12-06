@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Sapra | Portfolio</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial,sans-serif;
+            background-color:#f2f2f2;
+            color:#222
+        }
+        header{
+            background-color:#243b64;
+            color:white;
+            text-align:center;
+            padding:20px
+        }
+        header img{
+            width:90px;
+            height:90px;
+            border-radius:50%
+        }
+        nav{
+            background-color:#182a48;
+            padding:15px;
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            flex-wrap:wrap
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            padding:8px
+        }
+        nav a:hover{
+            background-color:#4169a1
+        }
+        section{
+            padding:25px;
+            margin:20px;
+            background-color:white;
+            border-radius:8px
+        }
+        h2{
+            color:#243b64
+        }
+        .container{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:15px
+        }
+        .card{
+            background-color:#f2f5fa;
+            width:250px;
+            padding:15px;
+            border-radius:8px
+        }
+        .card:hover{
+            background-color:#dceeff
+        }
+        footer{
+            background-color:#243b64;
+            color:white;
+            text-align:center;
+            padding:15px
+        }
+        @media(max-width:600px){
+            nav{
+                flex-direction:column;
+                align-items:center
+            }
+            .container{
+                flex-direction:column
+            }
+            .card{
+                width:auto
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="home">
+        <img src="Warrior_logo.jpg" alt="Aman Sapra logo">
+        <h1>Aman Sapra</h1>
+        <p> B.Tech Artificial Intelligence and Machine Learning | Roll No. 3</p>
+        <p>Learning web development by creating and practising.</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Practicals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am Aman Sapra, a B.Tech AIML student. I am interested in web development and learning how websites are built using HTML and CSS. This portfolio shows the practical topics I have studied and implemented.</p>
+            <p><b>Roll No.:</b> 3<br><b>Course:</b> B.Tech AIML</p>
+        </section>
+        <section id="skills">
+            <h2>My Skills</h2>
+            <p>HTML, CSS, headings, paragraphs, links, images, lists, tables, forms, semantic elements, box model, Flexbox, Grid, responsive layouts, hover effects, animations and multimedia.</p>
+        </section>
+        <section id="projects">
+            <h2>My HTML Practicals</h2>
+            <div class="container">
+                <div class="card">
+                    <h3>Practicals 1–4</h3>
+                    <p>Basic HTML, personal information, links, images, lists, tables and forms.</p>
+                </div>
+                <div class="card">
+                    <h3>Practicals 5–6</h3>
+                    <p>Semantic HTML elements and structured webpage content.</p>
+                </div>
+                <div class="card">
+                    <h3>Practical 7</h3>
+                    <p>CSS box model: width, height, padding, border and margin.</p>
+                </div>
+                <div class="card">
+                    <h3>Practicals 8–10</h3>
+                    <p>Flexbox navigation, CSS Grid and responsive webpage layouts.</p>
+                </div>
+                <div class="card">
+                    <h3>Practicals 11–12</h3>
+                    <p>CSS hover effects, transitions, animations and webpage styling.</p>
+                </div>
+                <div class="card">
+                    <h3>Practical 13</h3>
+                    <p>Adding audio and video to a webpage using HTML multimedia elements.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: Add your email address</p>
+            <p>GitHub: <a href="https://github.com/">Add your GitHub profile</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/">Add your LinkedIn profile</a></p>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 Aman Sapra | Personal Portfolio</p></footer>
+</body>
+</html>
